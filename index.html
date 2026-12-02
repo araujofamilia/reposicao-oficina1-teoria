@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reposição da Oficina 1 · Teorias em disputa · Teoria do Jornalismo</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="selo">Teoria do Jornalismo · PUC-Campinas · 2026/2 · Prof. Artur Araujo</div>
+  <h1>Reposição da Oficina 1</h1>
+  <p class="sub">Teorias em disputa: mini-parecer individual · vale 1,0</p>
+</header>
+
+<main>
+  <!-- TELA 1: regras e identificação -->
+  <section id="tela-entrada">
+    <div class="regras">
+      <h2>Leia antes de começar</h2>
+      <ol>
+        <li><strong>Identificação.</strong> Você entra com o seu <strong>nome completo</strong>, como está na lista de chamada.</li>
+        <li><strong>Cronômetro.</strong> Ao clicar em <em>Começar</em>, você tem <strong id="r-min">90</strong> minutos. O relógio corre no servidor: <strong>não para</strong>, nem se você fechar a página, trocar de aba ou desligar o aparelho.</li>
+        <li><strong>Não há recomeço.</strong> Cada nome começa uma vez só. Se a página fechar, volte aqui com o mesmo nome: você continua no mesmo caso, com as respostas salvas e o tempo que restar.</li>
+        <li><strong>Salvamento.</strong> As respostas são salvas sozinhas a cada 30 segundos.</li>
+        <li><strong>Fim do tempo.</strong> Quando o relógio zera, o que estiver escrito é entregue automaticamente. Depois de entregue, não reabre.</li>
+        <li><strong>Caso sorteado.</strong> Cada pessoa recebe um caso de jornal sorteado no início, com uma teoria obrigatória. A segunda teoria você escolhe.</li>
+        <li><strong>Registro.</strong> Ficam gravados o nome, o horário de cada acesso, o endereço de IP, o aparelho e quantas vezes a página saiu da tela.</li>
+        <li><strong>Consulta.</strong> Pode consultar suas anotações e o material do curso. Sem IA e sem ajuda de outra pessoa. Como há consulta, a exigência é maior que a da oficina em sala.</li>
+      </ol>
+      <p class="prazo" id="prazo"></p>
+    </div>
+
+    <form id="form-entrada" class="cartao" autocomplete="off">
+      <label for="nome">Nome completo</label>
+      <input id="nome" name="nome" type="text" required minlength="5" placeholder="Nome e todos os sobrenomes">
+      <label class="check"><input id="li" type="checkbox" required> Li as regras e entendi que, depois de começar, o tempo não para e não há recomeço.</label>
+      <button id="btn-comecar" type="submit">Começar</button>
+      <p id="msg-entrada" class="msg" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- TELA 2: a atividade -->
+  <section id="tela-atividade" hidden>
+    <div id="barra" class="barra">
+      <div><span class="rot">Nome</span> <span id="b-nome"></span></div>
+      <div class="relogio"><span class="rot">Tempo restante</span> <span id="relogio">--:--</span></div>
+      <div><span class="rot">Salvamento</span> <span id="b-salvo">ainda não salvo</span></div>
+    </div>
+    <p id="aviso-retomada" class="aviso" hidden>Você retomou a atividade. O tempo continuou correndo enquanto a página esteve fechada.</p>
+
+    <article id="caso" class="caso"></article>
+
+    <form id="form-respostas"></form>
+
+    <div class="final">
+      <button id="btn-entregar" type="button">Entregar agora</button>
+      <p class="dica">Ao entregar, não há como voltar. Se o tempo acabar antes, a entrega é automática.</p>
+    </div>
+  </section>
+
+  <!-- TELA 3: entregue -->
+  <section id="tela-fim" hidden>
+    <div class="cartao fim">
+      <h2>Atividade entregue</h2>
+      <p id="fim-texto"></p>
+      <p>Pode fechar esta página.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">Reposição da Oficina 1 · Teoria do Jornalismo (Turma 0101)</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

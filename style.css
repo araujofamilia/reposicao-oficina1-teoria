@@ -1,0 +1,42 @@
+:root{--tinta:#1d1d1b;--papel:#f6f3ec;--linha:#d8d2c4;--real:#8a1c1c;--ok:#1f5f3a;--suave:#6b665c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.55 Georgia,"Times New Roman",serif}
+.topo{border-bottom:3px double var(--tinta);padding:22px 18px 14px;text-align:center;background:#fffdf8}
+.selo{font:12px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+h1{margin:6px 0 2px;font-size:2rem}
+.sub{margin:0;color:var(--suave);font-style:italic}
+main{max-width:860px;margin:0 auto;padding:18px}
+h2{font-size:1.25rem;margin:0 0 10px}
+.regras{background:#fffdf8;border:1px solid var(--linha);padding:16px 20px;margin-bottom:18px}
+.regras li{margin:6px 0}
+.prazo{font:15px Arial,Helvetica,sans-serif;color:var(--real);margin:10px 0 0}
+.cartao{background:#fff;border:1px solid var(--linha);padding:18px 20px}
+label{display:block;font:600 15px Arial,Helvetica,sans-serif;margin:8px 0 6px}
+input[type=text]{width:100%;font:17px Georgia,serif;padding:10px;border:1px solid #aaa}
+.check{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:14px 0}
+button{font:700 16px Arial,Helvetica,sans-serif;background:var(--tinta);color:#fff;border:0;padding:12px 22px;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}
+.msg{color:var(--real);font:15px Arial,Helvetica,sans-serif;min-height:1.2em}
+.barra{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;background:var(--tinta);color:#fff;padding:10px 14px;font:14px Arial,Helvetica,sans-serif}
+.barra .rot{opacity:.65;text-transform:uppercase;font-size:11px;letter-spacing:.06em;margin-right:4px}
+.relogio #relogio{font:700 22px "Courier New",monospace}
+.barra.alerta{background:var(--real)}
+.aviso{background:#fff4d6;border:1px solid #e5c76b;padding:8px 12px;font:15px Arial,Helvetica,sans-serif}
+.caso{background:#fff;border:1px solid var(--linha);padding:18px 22px;margin:16px 0}
+.caso .intro{font:15px Arial,Helvetica,sans-serif;background:#f1efe8;padding:10px 12px;border-left:4px solid var(--tinta)}
+.caso .ident{font:14px Arial,Helvetica,sans-serif;color:var(--suave);text-transform:uppercase;letter-spacing:.04em;margin-top:14px}
+.caso h2.titulo{font-size:1.6rem;line-height:1.2;margin:6px 0}
+.caso .linha-fina{font-style:italic;margin:0 0 6px}
+.caso .autoria{font:14px Arial,Helvetica,sans-serif;margin:0 0 12px}
+.caso h3{font:700 14px Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid var(--linha);padding-bottom:3px;margin:18px 0 6px}
+.caso ul{margin:4px 0 0;padding-left:20px}
+.caso li{margin:4px 0}
+.pergunta{background:#fff;border:1px solid var(--linha);padding:14px 18px;margin:14px 0}
+.pergunta .bloco{font:12px Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+.pergunta p{margin:4px 0 8px;font-weight:700}
+textarea{width:100%;min-height:150px;font:16px/1.5 Georgia,serif;padding:10px;border:1px solid #aaa;resize:vertical}
+.final{text-align:center;margin:24px 0 40px}
+.dica{font:14px Arial,Helvetica,sans-serif;color:var(--suave)}
+.fim{text-align:center}
+.rodape{text-align:center;font:12px Arial,Helvetica,sans-serif;color:var(--suave);padding:20px}
+@media (max-width:600px){body{font-size:16px}h1{font-size:1.5rem}.caso{padding:14px}}
