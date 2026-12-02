@@ -20,7 +20,7 @@
 
 var CASOS_FILE_ID = '1NfI882J-k5SGJVA7n0cM93FGxg7SpYTG';
 var EMAIL_PROFESSOR = 'araujofamilia@gmail.com';
-var EMAIL_COPIA = 'artur.araujo@puc-campinas.edu.br';
+var EMAIL_COPIA = 'artur.araujo@puc-campinas.edu.br,artur.araujo@campinas.sp.gov.br';
 var FOLGA_ENTREGA_MS = 2 * 60 * 1000;   // tolerância de rede depois do fim do tempo
 var CABECALHO = ['token', 'nome', 'nome_digitado', 'caso', 'inicio', 'limite', 'status',
                  'ip_inicio', 'aparelho_inicio', 'navegador', 'acessos', 'saidas_da_pagina',
