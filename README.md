@@ -18,3 +18,5 @@ Atividade compensatória individual para quem não fez a Oficina 1 (mini-parecer
 - `index.html`, `style.css`, `app.js`: a página.
 - `config.js`: endereço do app da Web do Apps Script.
 - `apps-script/Code.gs`: o servidor. O banco de casos (com o gabarito) e a lista de quem deve a atividade ficam num arquivo privado no Drive do professor, fora deste repositório.
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
